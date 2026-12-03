@@ -1,0 +1,6 @@
+senhas.db
+__pycache__/
+.venv/
+build/
+dist/
+abrir.bat
